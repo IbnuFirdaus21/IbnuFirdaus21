@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hi there 👋 I'm Ibnu Firdaus Rachman 👋
 
-<!--
-**IbnuFirdaus21/IbnuFirdaus21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at Universitas Gunadarma, passionate about web development, databases, and applied AI/ML. I enjoy building full-stack projects from the ground up — from UI/UX design to backend logic and deployment.
 
-Here are some ideas to get you started:
+## 🔭 What I'm Working On
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **ReqIt** — a web platform supporting Indonesia's *Makanan Bergizi Gratis* (MBG / Free Nutritious Meals) program, featuring a 4-stage AI text-normalization pipeline for menu and allergy data.
+
+## 🛠️ Tech Stack
+
+**Languages:** Java, Python, PHP, Go, JavaScript, HTML, CSS, C  
+**Databases:** MySQL, PostgreSQL, MongoDB  
+**Frameworks & Tools:** React, Node.js, Express.js, Flask  
+**Deployment:** Vercel, Railway  
+**Dev Tools:** VS Code, XAMPP, Git/GitHub
+
+## 💡 Other Projects
+
+- **FoodBuddy** — a weather & location-based food recommendation chatbot
+- **Avocado Ripeness Detection** — a YOLOv8-based mobile ML app (officially copyright-registered / HAKI)
+- **Dual Swinging** — a small Unity game project
+
+---
+⭐️ Thanks for stopping by!
