@@ -5,6 +5,7 @@ Computer Science student at Universitas Gunadarma, passionate about web developm
 ## 🔭 What I'm Working On
 
 - **ReqIt** - a web platform supporting Indonesia's *Makanan Bergizi Gratis* (MBG / Free Nutritious Meals) program, featuring a 4-stage AI text-normalization pipeline for menu and allergy data.
+- **BioProcessLab** - a web platform for University bio process lab from Universitas Diponogoro.
 
 ## 🛠️ Tech Stack
 
